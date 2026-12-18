@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ArrowDown, ArrowRight, ArrowUpRight, Camera, Check, ChevronDown, Clock3, Instagram, Menu, MessageCircle, Play, Plus, Video, X, MapPin, Phone, Star, Send, Drone, Film, Printer, Music2, Sparkles, CalendarDays } from 'lucide-react'
+import { ArrowDown, ArrowRight, ArrowUpRight, Camera, Check, ChevronDown, Clock3, Instagram, Menu, MessageCircle, Play, Plus, Video, X, MapPin, Phone, Star, Film, Printer, Music2, Sparkles, CalendarDays } from 'lucide-react'
 
 const phone = '254790903246'
 const waBase = `https://wa.me/${phone}`
@@ -7,12 +7,10 @@ const photos = {
   hero: 'https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2200&q=90',
   portrait: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=85',
   wedding: 'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1000&q=85',
-  event: 'https://images.unsplash.com/photo-1507504031003-b417219a0-acde?auto=format&fit=crop&w=1000&q=85',
   camera: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1000&q=85',
   couple: 'https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=1000&q=85',
   celebration: 'https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1000&q=85',
-  film: 'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1000&q=85',
-  studio: 'https://images.unsplash.com/photo-1520857014576-2c4f4c972d57?auto=format&fit=crop&w=1000&q=85'
+  film: 'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1000&q=85'
 }
 
 const services = [
